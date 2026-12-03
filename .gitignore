@@ -1,5 +1,17 @@
+# Visual Studio
 .vs/
-bin/
-obj/
 *.user
 *.suo
+
+# Build output
+bin/
+obj/
+
+# User-specific files
+*.rsuser
+
+# Visual Studio Code
+.vscode/
+
+# ASP.NET Core
+appsettings.Local.json
