@@ -14,6 +14,7 @@ namespace Data_Access_Layer.Models
         public DateTime UpdatedAt { get; set; }
 
         [JsonIgnore] public Room? Room { get; set; }
+        [JsonIgnore] public Pg? Pg { get; set; }
         [JsonIgnore] public ICollection<Tenancy> Tenancies { get; set; } = new List<Tenancy>();
     }
 }

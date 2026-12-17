@@ -15,5 +15,6 @@ namespace Data_Access_Layer.Models
 
         [JsonIgnore] public Complaint? Complaint { get; set; }
         [JsonIgnore] public User? ByUser { get; set; }
+        [JsonIgnore] public Pg? Pg { get; set; }
     }
 }

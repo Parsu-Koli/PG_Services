@@ -14,5 +14,6 @@ namespace Data_Access_Layer.Models
 
         [JsonIgnore] public MeterReading? MeterReading { get; set; }
         [JsonIgnore] public Tenancy? Tenancy { get; set; }
+        [JsonIgnore] public Pg? Pg { get; set; }
     }
 }

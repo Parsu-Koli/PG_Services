@@ -18,5 +18,6 @@ namespace Data_Access_Layer.Models
         public DateTime UpdatedAt { get; set; }
 
         [JsonIgnore] public Invoice? Invoice { get; set; }
+        [JsonIgnore] public Pg? Pg { get; set; }
     }
 }

@@ -19,7 +19,10 @@ namespace Data_Access_Layer.Models
 
         [JsonIgnore] public User? Tenant { get; set; }
         [JsonIgnore] public Bed? Bed { get; set; }
+        [JsonIgnore] public Pg? Pg { get; set; }
         [JsonIgnore] public ICollection<Invoice> Invoices { get; set; } = new List<Invoice>();
         [JsonIgnore] public ICollection<TenantDocument> Documents { get; set; } = new List<TenantDocument>();
+        [JsonIgnore] public ICollection<ElectricityShare> ElectricityShares { get; set; } = new List<ElectricityShare>();
+        [JsonIgnore] public ICollection<Complaint> Complaints { get; set; } = new List<Complaint>();
     }
 }

@@ -16,5 +16,6 @@ namespace Data_Access_Layer.Models
         public DateTime UpdatedAt { get; set; }
 
         [JsonIgnore] public User? User { get; set; }
+        [JsonIgnore] public Pg? Pg { get; set; }
     }
 }

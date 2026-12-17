@@ -19,6 +19,7 @@ namespace Data_Access_Layer.Models
 
         [JsonIgnore] public Tenancy? Tenancy { get; set; }
         [JsonIgnore] public Room? Room { get; set; }
+        [JsonIgnore] public Pg? Pg { get; set; }
         [JsonIgnore] public User? AssignedToUser { get; set; }
         [JsonIgnore] public ICollection<ComplaintUpdate> Updates { get; set; } = new List<ComplaintUpdate>();
     }
