@@ -21,9 +21,11 @@ builder.Services.AddDbContext<AppDbContext>(options =>
 
 // Add Repositories
 builder.Services.AddScoped<IUserRepository, UserRepository>();
+builder.Services.AddScoped<IPgRepositoy, PgReposetory>();
 
 // Add Services
 builder.Services.AddScoped<IUserServices, UserService>();
+builder.Services.AddScoped<IPgServices, PgServices>();
 
 // Add Controllers and Swagger
 builder.Services.AddControllers();
